@@ -1,0 +1,13 @@
+.dart_tool/
+build/
+coverage/
+.idea/
+*.iml
+*.log
+.flutter-plugins-dependencies
+.metadata
+android/
+ios/
+pubspec.lock
+answers_template.md
+answers.md
